@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi there, I'm Ahmad Ali 👋
 
-<!--
-**codewith-ahmadali/codewith-ahmadali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **Frontend Web Developer** passionate about building clean, responsive, and user-friendly websites.
 
-Here are some ideas to get you started:
+### 🛠️ Tech Stack & Tools
+* **Frontend:** HTML5, CSS3, JavaScript (ES6+)
+* **Design:** Responsive Web Design, Flexbox, CSS Grid
+* **Tools:** Git, GitHub, GitHub Desktop, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 What I'm Working On
+* Building responsive web interfaces and interactive JavaScript projects.
+* Documenting my daily coding journey right here on GitHub.
+
+### 📫 Connect With Me
+* **GitHub:** [@codewith-ahmadali](https://github.com)
